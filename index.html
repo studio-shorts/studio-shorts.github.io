@@ -1,40 +1,67 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Studio Shorts</title>
-<style>
-* { box-sizing: border-box; }
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: #101827;
-    color: white;
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 25px;
-}
-main { max-width: 700px; }
-h1 { font-size: 48px; margin-bottom: 15px; }
-p { color: #bdc8d8; font-size: 18px; line-height: 1.7; }
-a { color: #70a5ff; text-decoration: none; }
-a:hover { text-decoration: underline; }
-footer { margin-top: 60px; font-size: 14px; color: #8995a7; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio Shorts — Carnet d'Histoires</title>
+<meta name="description" content="Studio Shorts est l'outil personnel qui prépare et publie les Shorts de la chaîne YouTube Carnet d'Histoires.">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-    <h1>Studio Shorts</h1>
-    <p>Votre espace de gestion et de publication de vidéos YouTube Shorts.</p>
-    <p>Studio Shorts est un outil personnel permettant de gérer et publier des vidéos sur votre propre chaîne YouTube.</p>
-    <footer>
-        <a href="privacy.html">Politique de confidentialité</a>
-        <p>© 2026 Studio Shorts</p>
-    </footer>
+<main class="feuille">
+  <header>
+    <img src="logo.png" alt="Logo de Carnet d'Histoires">
+    <div>
+      <h1><mark>Studio Shorts</mark></h1>
+      <p class="sous-titre">L'atelier de la chaîne YouTube Carnet d'Histoires</p>
+    </div>
+  </header>
+  <nav>
+    <a href="privacy.html">Politique de confidentialité</a>
+    <a href="#english">English</a>
+    <a href="https://www.youtube.com/@CarnetDHistoires">La chaîne YouTube</a>
+  </nav>
+
+  <h2>À quoi sert Studio Shorts ?</h2>
+  <p>Studio Shorts est un outil personnel. Il sert uniquement à préparer et publier les Shorts
+     de <strong>notre propre chaîne YouTube, <a href="https://www.youtube.com/@CarnetDHistoires">Carnet d'Histoires</a></strong> :
+     de courtes histoires animées en papier découpé, drôles, émouvantes ou mystérieuses.</p>
+
+  <h2>Comment ça marche</h2>
+  <ol>
+    <li>Les histoires de la semaine sont écrites et relues.</li>
+    <li>Le propriétaire de la chaîne valide chaque histoire avant sa fabrication.</li>
+    <li>Studio Shorts fabrique la vidéo verticale : images, voix off et musique.</li>
+    <li>Studio Shorts envoie la vidéo sur la chaîne Carnet d'Histoires et programme sa publication.</li>
+  </ol>
+
+  <h2>Qui peut l'utiliser ?</h2>
+  <p>Seul le propriétaire de la chaîne Carnet d'Histoires se connecte à Studio Shorts. L'outil n'est
+     pas proposé au public : il n'y a ni inscription, ni compte client, ni accès à la chaîne de quelqu'un d'autre.</p>
+  <p>Studio Shorts utilise les services d'API YouTube. En savoir plus sur les données concernées :
+     <a href="privacy.html">politique de confidentialité</a>.</p>
+
+  <section class="langue" id="english" lang="en">
+    <h2>About Studio Shorts</h2>
+    <p>Studio Shorts is a personal tool. Its only purpose is to prepare and publish Shorts on
+       <strong>our own YouTube channel, <a href="https://www.youtube.com/@CarnetDHistoires">Carnet d'Histoires</a></strong>:
+       short animated stories in a paper-cutout style.</p>
+    <ol>
+      <li>The stories of the week are written and proofread.</li>
+      <li>The channel owner approves each story before it is produced.</li>
+      <li>Studio Shorts renders the vertical video (images, voice-over and music).</li>
+      <li>Studio Shorts uploads the video to the Carnet d'Histoires channel and schedules its publication.</li>
+    </ol>
+    <p>Only the owner of the Carnet d'Histoires channel signs in to Studio Shorts. The tool is not offered to the
+       public: there is no sign-up, no customer account and no access to anyone else's channel.
+       Studio Shorts uses YouTube API Services — see our <a href="privacy.html#english">privacy policy</a>.</p>
+  </section>
+
+  <footer>
+    Contact : 14 rue de Thionville, 75019 Paris, France ·
+    <a href="privacy.html">Confidentialité / Privacy</a>
+  </footer>
 </main>
 </body>
 </html>
